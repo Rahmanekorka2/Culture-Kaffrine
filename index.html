@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>Culture Kaffrine</title>
+<meta name="description" content="Agenda, artistes et patrimoine de la région de Kaffrine, avec le Centre Culturel Régional et la FERACK.">
+<meta name="theme-color" content="#25235f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="evite" href="#contenu">Aller au contenu</a>
+<header>
+  <a class="marque" href="#/"><img src="icones/icone.svg" alt="" width="36" height="36">Culture Kaffrine</a>
+  <nav aria-label="Navigation principale">
+    <a href="#/agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></svg>Agenda</a>
+    <a href="#/artistes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12l-3 8 2 8H7l2-8zM6 4c3 2 9 2 12 0"/></svg>Artistes</a>
+    <a href="#/patrimoine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M5 20V9q2-3 4 0v11M10 20V5q2-3 4 0v15M15 20v-9q2-3 4 0v9"/></svg>Patrimoine</a>
+    <a href="#/ferack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a3 3 0 1 0 .1 0M5 20c0-9 14-9 14 0M4 9a2 2 0 1 0 .1 0M20 9a2 2 0 1 0 .1 0"/></svg>FERACK</a>
+    <a href="#/centre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M6 9v11h12V9M10 20v-6h4v6"/></svg>Le centre</a>
+  </nav>
+</header>
+<p id="horsligne" role="status" hidden>Vous êtes hors ligne. Les informations affichées peuvent dater de votre dernière visite.</p>
+<main id="contenu" tabindex="-1"><p class="bande">Chargement…</p></main>
+<footer>
+  <p><strong>Centre Culturel Régional de Kaffrine</strong><br>Ministère de la Culture, Sénégal</p>
+  <p><button id="installer" hidden>Installer l'application</button></p>
+</footer>
+<noscript><p class="bande">Activez JavaScript pour consulter l'application.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

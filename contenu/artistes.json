@@ -1,0 +1,28 @@
+{
+  "artistes": [
+    {
+      "id": "jeune-espoir-de-kaffrine",
+      "nom": "Jeune Espoir de Kaffrine",
+      "discipline": "Compagnie",
+      "lieu": "Kaffrine",
+      "texte": "Compagnie présidée par Diamly Pène, initiateur du festival Ada Ak Cosan.",
+      "source": { "nom": "allAfrica", "url": "https://fr.allafrica.com/stories/202512230136.html" }
+    },
+    {
+      "id": "baba-sy",
+      "nom": "Baba Sy",
+      "discipline": "Artiste",
+      "lieu": "Kaffrine",
+      "texte": "Président de l'association qui porte le festival Japal Ma Jap. Il plaide pour un complexe culturel régional.",
+      "source": { "nom": "Seneweb", "url": "https://www.seneweb.com/en/news/Culture/21st-edition-of-the-kaffrine-international-arts-and-culture-festival-artist-baba-sy-advocates-for-a-regional-cultural-complex_n_478649.html" }
+    },
+    {
+      "id": "modou-mbaye",
+      "nom": "Modou Mbaye et son orchestre",
+      "discipline": "Musique",
+      "lieu": "Malem Hodar",
+      "texte": "Ils ont ouvert la Fête de la musique 2026 à Malem Hodar, sur la place Guinaw Rail.",
+      "source": { "nom": "allAfrica", "url": "https://fr.allafrica.com/stories/202606230238.html" }
+    }
+  ]
+}
