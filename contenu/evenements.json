@@ -1,0 +1,38 @@
+{
+  "evenements": [
+    {
+      "id": "kay-wane-sa-talent-2026",
+      "titre": "Kay Wane Sa Talent, 4e édition",
+      "type": "Festival",
+      "debut": "2026-11-21",
+      "lieu": "Mabo",
+      "resume": "Mabo accueille la quatrième édition du festival « Kay Wane Sa Talent ».",
+      "source": { "nom": "allAfrica", "url": "https://fr.allafrica.com/stories/202611190505.html" }
+    },
+    {
+      "id": "ada-ak-cosan-2026",
+      "titre": "Ada Ak Cosan, 5e édition",
+      "type": "Festival",
+      "debut": "2026-10-06",
+      "dateTexte": "Jusqu'au 6 octobre 2026",
+      "lieu": "Kaffrine",
+      "resume": "Théâtre, chant, danse et spectacle de clown, avec une opération de don de sang.",
+      "source": { "nom": "allAfrica", "url": "https://fr.allafrica.com/stories/202610050703.html" }
+    },
+    {
+      "id": "japal-ma-jap-2025",
+      "titre": "Japal Ma Jap, 21e édition",
+      "type": "Festival",
+      "debut": "2025-12-24",
+      "fin": "2025-12-27",
+      "lieu": "Kaffrine",
+      "resume": "Contes, danse et spectacles pour la 21e édition du festival, parrainée par Pape Maguette Ngom.",
+      "source": { "nom": "allAfrica", "url": "https://fr.allafrica.com/stories/202512270063.html" }
+    }
+  ],
+  "rendezVous": [
+    { "nom": "Ada Ak Cosan", "periode": "Octobre", "texte": "Festival initié par Diamly Pène autour des expressions culturelles et artistiques." },
+    { "nom": "Kay Wane Sa Talent", "periode": "Novembre", "texte": "Le festival de Mabo." },
+    { "nom": "Japal Ma Jap", "periode": "Décembre", "texte": "Festival d'arts et de culture, plus de vingt éditions à Kaffrine." }
+  ]
+}

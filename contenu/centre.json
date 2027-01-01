@@ -1,0 +1,29 @@
+{
+  "nom": "Centre Culturel Régional de Kaffrine",
+  "presentation": [
+    "Le Centre Culturel Régional de Kaffrine est un service déconcentré du ministère de la Culture du Sénégal. Il accompagne les artistes et les structures culturelles des quatre départements de la région : Kaffrine, Birkelane, Malem Hodar et Koungheul.",
+    "Il dispose d'une bibliothèque, organise des ateliers artistiques et travaille à la promotion de la lecture publique."
+  ],
+  "directeur": "Abdourahmane Diallo",
+  "activites": [
+    { "titre": "Bibliothèque", "texte": "Un lieu de lecture publique au cœur des missions du centre." },
+    { "titre": "Ateliers pour enfants", "texte": "Peinture et poésie, pour une première pratique artistique." },
+    { "titre": "Opération enfance culture", "texte": "Un camp de vacances consacré à la culture." },
+    { "titre": "Banquet philosophique et littéraire", "texte": "Un rendez-vous d'échanges autour des idées et des livres." },
+    { "titre": "KAF-GRAFF", "texte": "Le festival de graffiti porté par le centre." }
+  ],
+  "contact": {
+    "adresse": "Quartier Diamaguène, Kaffrine, Sénégal",
+    "repere": "Derrière le cimetière catholique",
+    "telephone": "+221 33 946 17 87",
+    "email": "ccrkaf@gmail.com",
+    "whatsapp": "",
+    "facebook": "",
+    "horaires": [],
+    "aConfirmer": true
+  },
+  "sources": [
+    { "nom": "Senlocal", "url": "https://senlocal.com/entreprises/centre-culturel-regional-de-kaffrine" },
+    { "nom": "Au Sénégal", "url": "https://www.au-senegal.com/centre-culturel-regional-de-kaffrine,3681.html?lang=fr" }
+  ]
+}

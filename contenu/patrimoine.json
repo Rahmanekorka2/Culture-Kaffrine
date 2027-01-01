@@ -1,0 +1,45 @@
+{
+  "patrimoine": [
+    {
+      "id": "wanar",
+      "nom": "Cercles mégalithiques de Wanar",
+      "type": "Site archéologique",
+      "lieu": "Région de Kaffrine",
+      "texte": "Cette nécropole compte 21 cercles de pierres dressées, dont un cercle double. Elle appartient aux Cercles mégalithiques de Sénégambie, inscrits au patrimoine mondial de l'UNESCO en 2006 avec Sine Ngayène, Wassu et Kerbatch.",
+      "source": { "nom": "UNESCO", "url": "https://whc.unesco.org/fr/list/1226/" }
+    },
+    {
+      "id": "deeg-boye",
+      "nom": "Mare sacrée de Deeg Boye",
+      "type": "Site naturel et sacré",
+      "lieu": "Gniby",
+      "texte": "Une partie des communautés voisines tient cette mare pour un lieu sacré, lié aux croyances et aux traditions locales. Selon l'historien Ngane Ngom, elle jouait aussi un rôle comparable à celui d'un forage.",
+      "source": { "nom": "Au Sénégal", "url": "https://au-senegal.com/deeg-boye-a-la-decouverte-d-une-mysterieuse-mare-sacree-au-coeur-du-senegal,18603.html" }
+    },
+    {
+      "id": "gare-de-kaffrine",
+      "nom": "Gare ferroviaire de Kaffrine",
+      "type": "Monument",
+      "lieu": "Kaffrine",
+      "texte": "Implantée en 1911, la gare historique figure parmi les sites mis en avant par le catalogue du patrimoine régional.",
+      "source": { "nom": "allAfrica", "url": "https://fr.allafrica.com/stories/202609150494.html" }
+    },
+    {
+      "id": "intronisation-du-beuleup",
+      "nom": "Intronisation du Beuleup",
+      "type": "Tradition",
+      "lieu": "Région de Kaffrine",
+      "texte": "Cette cérémonie traditionnelle d'intronisation est l'un des éléments du patrimoine immatériel recensés dans le catalogue régional.",
+      "source": { "nom": "allAfrica", "url": "https://fr.allafrica.com/stories/202609150494.html" }
+    },
+    {
+      "id": "ngoyaane",
+      "nom": "Ngoyaane",
+      "type": "Musique",
+      "lieu": "Saloum, Malem Hodar",
+      "texte": "Genre musical du Saloum. En juin 2026, un plaidoyer a été lancé à Malem Hodar pour un album réunissant les artistes du département, afin de préserver et de promouvoir ce patrimoine.",
+      "source": { "nom": "allAfrica", "url": "https://fr.allafrica.com/stories/202606230238.html" }
+    }
+  ],
+  "galerie": []
+}

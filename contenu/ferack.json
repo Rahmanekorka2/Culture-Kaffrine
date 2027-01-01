@@ -1,0 +1,28 @@
+{
+  "sigle": "FERACK",
+  "nom": "Fédération Régionale des Acteurs Culturels de Kaffrine",
+  "presentation": [
+    "La FERACK rassemble les acteurs culturels de la région. Elle les met en réseau, coordonne leurs actions et les représente."
+  ],
+  "president": "Diamly Pène",
+  "priorites": [
+    { "titre": "Formaliser", "texte": "Accompagner les associations culturelles vers une existence légale." },
+    { "titre": "Former", "texte": "Renforcer les compétences des acteurs culturels." },
+    { "titre": "Financer", "texte": "Faciliter l'accès aux financements." }
+  ],
+  "projets": [
+    "Un forum régional des acteurs culturels",
+    "Un festival culturel itinérant"
+  ],
+  "reperes": [
+    { "date": "5 février 2024", "texte": "Lancement officiel au conseil départemental de Kaffrine par le ministre de la Culture, Aliou Sow, avec un appui de 5 millions de FCFA. Fallou Ndiéguène en est le premier président." },
+    { "date": "Février 2026", "texte": "Fin du mandat du premier bureau." },
+    { "date": "Octobre 2026", "texte": "Diamly Pène, nouveau président, présente ses priorités." }
+  ],
+  "contact": { "telephone": "", "email": "", "whatsapp": "" },
+  "sources": [
+    { "nom": "APS", "url": "https://aps.sn/kaffrine-la-formalisation-cheval-de-bataille-du-nouveau-president-des-acteurs-culturels/" },
+    { "nom": "allAfrica", "url": "https://fr.allafrica.com/stories/202402080133.html" },
+    { "nom": "Ministère de la Culture", "url": "https://www.culture.gouv.sn/index.php/2024/03/20/cinq-millions-dappui-aux-artistes-de-kaffrine-ferack/" }
+  ]
+}
